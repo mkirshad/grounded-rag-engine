@@ -1,0 +1,59 @@
+{
+ "_note": "Settings read by the engine. Paths are relative to this folder. parts.json is made by collector/make_parts.py.",
+ "name": "demo-kb",
+ "title": "Demo KB: church, state and the promise of justice",
+ "connector": "demo-kb",
+ "texts_dir": ".",
+ "rag_dir": "rag",
+ "local_modules_dir": "rag",
+ "base_db": null,
+ "families": [
+  "kb-demo",
+  "kb-demo-private"
+ ],
+ "private_families": [
+  "kb-demo-private"
+ ],
+ "first_id": 1000000,
+ "id_step": 1000000,
+ "max_files_per_family": 9,
+ "max_db_mb": 90,
+ "bytes_per_char": 3.6,
+ "db_glob": "kb-demo*.sqlite",
+ "embedding_model": "BAAI/bge-m3",
+ "translation_model": "claude-opus-5-5",
+ "parts_file": "parts.json",
+ "instructions_file": "CONNECTOR.md",
+ "search_description": "Search the demo KB (founding texts on toleration and secularism, US court rulings, UN declarations and reports) for ",
+ "verses": false,
+ "wording": {
+  "words_found": "key words found",
+  "found": "Related passages exist: answer only if a passage really says it, else say the KB does not address it.",
+  "not_found": "NOT IN THE KB: nothing close in any text (below are only the nearest passages).",
+  "search_help": "a question. Give the question in plain English and, for sharper results, a few exact key words or a short quotation in arabic_words (the exact-word field). books: optional list of keys from list_books. Returns the best passages, each with its reference and text, plus a check whether the KB covers the question at all.",
+  "list_help": "List the texts in the KB with their keys (for search_kb's books filter) and passage counts.",
+  "list_header": "key | title | passages | search"
+ },
+ "quality": {
+  "cache_tag": "demo-kb",
+  "word_lists": {
+   "english": [
+    "texts/church-and-state/virginia-statute-for-religious-freedom-1786.txt",
+    "texts/church-and-state/jefferson-1802-letter-to-the-danbury-baptists.txt",
+    "texts/founding-texts/locke-1689-a-letter-concerning-toleration.txt",
+    "texts/founding-texts/holyoake-1896-english-secularism-a-confession-of-belief.txt",
+    "texts/founding-texts/paine-1797-agrarian-justice.txt",
+    "texts/un-and-official/universal-declaration-of-human-rights-1948.txt",
+    "texts/un-and-official/un-millennium-declaration-2000-a-res-55-2.txt",
+    "texts/un-and-official/un-2018-alston-report-extreme-poverty-and-human-rights-united-states-a-hrc-38-33-add-1.txt",
+    "texts/un-and-official/ussc-2023-demographic-differences-in-federal-sentencing.txt",
+    "texts/church-and-state/soviet-1918-decree-on-separation-of-church-and-state.txt",
+    "texts/court-rulings/us-supreme-court-everson-v-board-of-education-1947.txt",
+    "texts/court-rulings/us-supreme-court-engel-v-vitale-1962.txt",
+    "texts/court-rulings/us-supreme-court-gideon-v-wainwright-1963.txt"
+   ],
+   "urdu": [],
+   "arabic": []
+  }
+ }
+}

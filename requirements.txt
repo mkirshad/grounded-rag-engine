@@ -1,0 +1,13 @@
+# core: building and searching a KB
+numpy>=1.26
+sentence-transformers>=3.0     # BGE-M3 embeddings (downloads BAAI/bge-m3 on first use, ~2.3 GB)
+torch>=2.2                     # CPU is enough; a CUDA GPU makes embedding much faster
+# the MCP connector (Claude Desktop / Claude Code)
+mcp>=2.3
+# collecting sources
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+pymupdf>=1.24                  # PDF text (fitz)
+# optional: Batch-API translation and scan reading with Claude
+anthropic>=0.60

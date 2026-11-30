@@ -1,0 +1,119 @@
+{
+ "_note": "Made by tools\\make_parts.py from SOURCES.tsv and the readability lock. file = relative to this KB's folder. the second family = copyrighted pages kept as private research copies. Do not edit by hand: change the rules and run the tool.",
+ "groups": {
+  "church-and-state": [
+   "virginia-statute-for-religious-freedom-1786",
+   "jefferson-1802-letter-to-the-danbury-baptists",
+   "soviet-1918-decree-on-separation-of-church-and-state"
+  ],
+  "founding-texts": [
+   "locke-1689-a-letter-concerning-toleration",
+   "holyoake-1896-english-secularism-a-confession-of-belief",
+   "paine-1797-agrarian-justice"
+  ],
+  "un-and-official": [
+   "universal-declaration-of-human-rights-1948",
+   "un-millennium-declaration-2000-a-res-55-2",
+   "un-2018-alston-report-extreme-poverty-and-human-rights-united-states-a-hrc-38-",
+   "ussc-2023-demographic-differences-in-federal-sentencing"
+  ],
+  "court-rulings": [
+   "us-supreme-court-everson-v-board-of-education-1947",
+   "us-supreme-court-engel-v-vitale-1962",
+   "us-supreme-court-gideon-v-wainwright-1963"
+  ]
+ },
+ "parts": {
+  "virginia-statute-for-religious-freedom-1786": {
+   "title": "Thomas Jefferson; Virginia General Assembly, Virginia Statute for Religious Freedom, 1786",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\church-and-state\\virginia-statute-for-religious-freedom-1786.txt",
+   "family": "kb-demo"
+  },
+  "jefferson-1802-letter-to-the-danbury-baptists": {
+   "title": "Thomas Jefferson, Letter to the Danbury Baptists, 1802",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\church-and-state\\jefferson-1802-letter-to-the-danbury-baptists.txt",
+   "family": "kb-demo"
+  },
+  "locke-1689-a-letter-concerning-toleration": {
+   "title": "John Locke, tr. William Popple, A Letter Concerning Toleration, 1689",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\founding-texts\\locke-1689-a-letter-concerning-toleration.txt",
+   "family": "kb-demo"
+  },
+  "holyoake-1896-english-secularism-a-confession-of-belief": {
+   "title": "George Jacob Holyoake, English Secularism: A Confession of Belief, 1896",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\founding-texts\\holyoake-1896-english-secularism-a-confession-of-belief.txt",
+   "family": "kb-demo"
+  },
+  "paine-1797-agrarian-justice": {
+   "title": "Thomas Paine, Agrarian Justice, 1797",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\founding-texts\\paine-1797-agrarian-justice.txt",
+   "family": "kb-demo"
+  },
+  "universal-declaration-of-human-rights-1948": {
+   "title": "United Nations General Assembly, Universal Declaration of Human Rights, 1948",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\un-and-official\\universal-declaration-of-human-rights-1948.txt",
+   "family": "kb-demo"
+  },
+  "un-millennium-declaration-2000-a-res-55-2": {
+   "title": "United Nations General Assembly, United Nations Millennium Declaration (A/RES/55/2), 2000",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\un-and-official\\un-millennium-declaration-2000-a-res-55-2.txt",
+   "family": "kb-demo"
+  },
+  "un-2018-alston-report-extreme-poverty-and-human-rights-united-states-a-hrc-38-": {
+   "title": "Philip Alston, UN Special Rapporteur on extreme poverty and human rights, Report of the Special Rapporteur on extreme poverty and human rights on his mission to the United States of America (A/HRC/38/33/Add.1), 2018",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\un-and-official\\un-2018-alston-report-extreme-poverty-and-human-rights-united-states-a-hrc-38-33-add-1.txt",
+   "family": "kb-demo"
+  },
+  "ussc-2023-demographic-differences-in-federal-sentencing": {
+   "title": "United States Sentencing Commission, Demographic Differences in Federal Sentencing, 2023",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\un-and-official\\ussc-2023-demographic-differences-in-federal-sentencing.txt",
+   "family": "kb-demo"
+  },
+  "soviet-1918-decree-on-separation-of-church-and-state": {
+   "title": "Council of People's Commissars of the RSFSR, Decree on the Separation of Church from State and School from Church (Decree on Freedom of Conscience, and on Clerical and Religious Societies), 1918",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\church-and-state\\soviet-1918-decree-on-separation-of-church-and-state.txt",
+   "family": "kb-demo"
+  },
+  "us-supreme-court-everson-v-board-of-education-1947": {
+   "title": "Supreme Court of the United States, Everson v. Board of Education, 330 U.S. 1 (1947), 1947",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\court-rulings\\us-supreme-court-everson-v-board-of-education-1947.txt",
+   "family": "kb-demo"
+  },
+  "us-supreme-court-engel-v-vitale-1962": {
+   "title": "Supreme Court of the United States, Engel v. Vitale, 370 U.S. 421 (1962), 1962",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\court-rulings\\us-supreme-court-engel-v-vitale-1962.txt",
+   "family": "kb-demo"
+  },
+  "us-supreme-court-gideon-v-wainwright-1963": {
+   "title": "Supreme Court of the United States, Gideon v. Wainwright, 372 U.S. 335 (1963), 1963",
+   "kind": "book",
+   "refs": "pages-or-section",
+   "file": "texts\\court-rulings\\us-supreme-court-gideon-v-wainwright-1963.txt",
+   "family": "kb-demo"
+  }
+ }
+}

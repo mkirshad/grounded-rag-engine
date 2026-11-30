@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.tmp
+# a built index of YOUR own KB: keep it out unless the texts may be published
+/my-kb/

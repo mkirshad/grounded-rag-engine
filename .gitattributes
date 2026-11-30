@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.sqlite binary
+*.npy binary
+*.pdf binary
+*.html -text
